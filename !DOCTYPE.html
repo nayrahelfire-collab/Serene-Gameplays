@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SERENE GAMEPLAYS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-bg: #e0f7fa; /* Soft sky blue */
+            --color-text: #01579b; /* Deep navy blue */
+            --color-primary: #81d4fa; /* Bright sky blue */
+            --color-accent: #ffffff; /* White */
+            --color-shadow: rgba(1, 87, 155, 0.1);
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: var(--color-bg);
+            color: var(--color-text);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        #snowflake-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .snowflake {
+            color: #b3e5fc;
+            position: absolute;
+            user-select: none;
+            cursor: default;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+            z-index: 10;
+        }
+
+        h1 {
+            margin: 0;
+            font-weight: 600;
+            font-size: 2.8rem;
+            letter-spacing: 2px;
+            background: linear-gradient(135deg, #01579b, #81d4fa);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+        }
+
+        h1::after {
+            content: '✿';
+            font-size: 1.2rem;
+            position: absolute;
+            top: -10px;
+            right: -30px;
+            color: var(--color-primary);
+        }
+
+        main {
+            width: 100%;
+            max-width: 900px;
+            z-index: 10;
+        }
+
+        .seccion {
+            background-color: var(--color-accent);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 30px var(--color-shadow);
+            transition: transform 0.3s ease-out;
+            text-align: center;
+        }
+
+        .seccion:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            font-weight: 600;
+            margin-top: 0;
+            margin-bottom: 25px;
+            color: var(--color-text);
+            border-bottom: 2px solid var(--color-primary);
+            display: inline-block;
+            padding-bottom: 5px;
+            text-transform: uppercase;
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+        }
+
+        .lista-botones {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .boton-video {
+            flex: 1 1 200px;
+            max-width: 300px;
+            background-color: var(--color-accent);
+            color: var(--color-text);
+            padding: 15px 25px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            border: 2px solid var(--color-primary);
+            transition: all 0.2s ease-out;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .boton-video:hover {
+            background-color: var(--color-primary);
+            color: white;
+            box-shadow: 0 8px 25px rgba(129, 212, 250, 0.4);
+            transform: scale(1.03);
+        }
+
+        .boton-video:hover::after {
+            content: '❆';
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            opacity: 0.6;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div id="snowflake-container"></div>
+
+    <header>
+        <h1>SERENE GAMEPLAYS</h1>
+    </header>
+
+    <main>
+        <div class="seccion">
+            <h2>MM2 Gameplays</h2>
+            <div class="lista-botones">
+                <a href="https://streamable.com/b1givv" target="_blank" class="boton-video">
+                    Watch on Streamable
+                </a>
+            </div>
+        </div>
+
+        <div class="seccion">
+            <h2>Blox Fruits</h2>
+            <div class="lista-botones">
+                <a href="https://www.mediafire.com/file/yves60ou8yx9wqe/Blox_fruits.mp4/file" target="_blank" class="boton-video">
+                    Download / Watch Video
+                </a>
+            </div>
+        </div>
+
+        <div class="seccion">
+            <h2>Adopt Me</h2>
+            <div class="lista-botones">
+                <a href="https://www.mediafire.com/file/niky4ie4dryx9jm/Adopt_me.mp4/file" target="_blank" class="boton-video">
+                    Gameplay #1
+                </a>
+                <a href="https://www.mediafire.com/file/ht3j3xytdm3tttv/Adopt_me_2.mp4/file" target="_blank" class="boton-video">
+                    Gameplay #2
+                </a>
+            </div>
+        </div>
+
+        <div class="seccion">
+            <h2>Giveaways</h2>
+            <div class="lista-botones">
+                <a href="https://www.mediafire.com/file/tbbofpmheywjn3t/Give_wat_3.mp4/file" target="_blank" class="boton-video">
+                    Giveaway #1
+                </a>
+                <a href="https://www.mediafire.com/file/dwi47vgvrpqtm5c/Giveway_%25282%2529.mp4/file" target="_blank" class="boton-video">
+                    Giveaway #2
+                </a>
+                <a href="https://www.mediafire.com/file/7q5ort2evlsvz17/Giveway.mp4/file" target="_blank" class="boton-video">
+                    Giveaway #3
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const container = document.getElementById('snowflake-container');
+        const count = 50;
+        const characters = ['❆', '❅', '°'];
+
+        function createSnowflake() {
+            const snowflake = document.createElement('div');
+            snowflake.classList.add('snowflake');
+            snowflake.innerText = characters[Math.floor(Math.random() * characters.length)];
+            snowflake.style.left = Math.random() * 100 + 'vw';
+            const size = Math.random() * 1.5 + 0.5 + 'rem';
+            snowflake.style.fontSize = size;
+            const duration = Math.random() * 10 + 5 + 's';
+            snowflake.style.animation = `fall ${duration} linear infinite`;
+            snowflake.style.animationDelay = Math.random() * 5 + 's';
+            container.appendChild(snowflake);
+        }
+
+        for (let i = 0; i < count; i++) {
+            createSnowflake();
+        }
+
+        const styleSheet = document.createElement("style");
+        styleSheet.type = "text/css";
+        styleSheet.innerText = `
+            @keyframes fall {
+                0% { top: -50px; opacity: 1; transform: translateX(0px) rotate(0deg); }
+                100% { top: 100vh; opacity: 0; transform: translateX(${Math.random() * 100 - 50}px) rotate(${Math.random() * 360}deg); }
+            }
+        `;
+        document.head.appendChild(styleSheet);
+    </script>
+</body>
+</html>
